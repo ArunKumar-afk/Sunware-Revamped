@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useState, useEffect } from "react";
 
 type ModalType = "privacy" | "terms" | null;
@@ -263,19 +263,19 @@ export default function Footer() {
 
             {/* Bottom bar */}
             <div style={{ borderTop: "1px solid rgba(255,255,255,0.08)", marginTop: "30px", paddingTop: "20px", display: "flex", flexWrap: "wrap", justifyContent: "space-between", alignItems: "center", gap: "12px" }}>
-              <p style={{ color: "#666", fontSize: "13px", margin: 0 }}>
+              <p style={{ color: "#aaa", fontSize: "13px", margin: 0 }}>
                 © {new Date().getFullYear()} Sunware Technologies. All rights reserved.
               </p>
               <div style={{ display: "flex", gap: "20px" }}>
                 <button onClick={() => setModal("privacy")}
-                  style={{ background: "none", border: "none", cursor: "pointer", color: "#666", fontSize: "13px", padding: 0, transition: "color 0.2s" }}
+                  style={{ background: "none", border: "none", cursor: "pointer", color: "#aaa", fontSize: "13px", padding: 0, transition: "color 0.2s" }}
                   onMouseEnter={e => (e.currentTarget.style.color = "#EF7F1A")}
-                  onMouseLeave={e => (e.currentTarget.style.color = "#666")}
+                  onMouseLeave={e => (e.currentTarget.style.color = "#aaa")}
                 >Privacy Policy</button>
                 <button onClick={() => setModal("terms")}
-                  style={{ background: "none", border: "none", cursor: "pointer", color: "#666", fontSize: "13px", padding: 0, transition: "color 0.2s" }}
+                  style={{ background: "none", border: "none", cursor: "pointer", color: "#aaa", fontSize: "13px", padding: 0, transition: "color 0.2s" }}
                   onMouseEnter={e => (e.currentTarget.style.color = "#EF7F1A")}
-                  onMouseLeave={e => (e.currentTarget.style.color = "#666")}
+                  onMouseLeave={e => (e.currentTarget.style.color = "#aaa")}
                 >Terms of Use</button>
               </div>
             </div>
