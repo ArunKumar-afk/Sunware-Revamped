@@ -26,9 +26,9 @@ export const metadata: Metadata = {
 
 const content = `<!-- Careers Hero Start -->
         <div class="banner__one" style="position: relative; overflow: hidden; background: #fff;">
-                <video autoplay loop muted playsinline style="position: absolute; top: 50%; left: 50%; width: 100%; height: 100%; object-fit: cover; transform: translate(-50%, -50%); z-index: 0; opacity: 0.6;">
-                        <source src="/waves_2.mp4" type="video/mp4">
+                <video id="careers-bg-video" loop muted playsinline preload="none" aria-hidden="true" style="position: absolute; top: 50%; left: 50%; width: 100%; height: 100%; object-fit: cover; transform: translate(-50%, -50%); z-index: 0; opacity: 0.6;">
                 </video>
+                <script>(function(){if(window.innerWidth>768){var v=document.getElementById('careers-bg-video');var s=document.createElement('source');s.src='/waves_2.mp4';s.type='video/mp4';v.appendChild(s);v.play().catch(function(){});}})()</script>
                 <div class="container" style="position: relative; z-index: 5; padding: 120px 0;">
                         <div class="row al-center">
                                 <div class="col-lg-6">

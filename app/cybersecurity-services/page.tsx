@@ -25,7 +25,7 @@ export const metadata: Metadata = {
 };
 
 const content = `
-<section class="story-hero" style="background: linear-gradient(rgba(10,15,30,0.45), rgba(10,15,30,0.65)), url('/images/Technologies/Sunware_Technologies_Cybersecurity.png'); background-size: cover; background-position: center; padding: 40px 0 100px 0;">
+<section class="story-hero" style="background: linear-gradient(rgba(10,15,30,0.45), rgba(10,15,30,0.65)), url('/images/Technologies/Sunware_Technologies_Cybersecurity.webp'); background-size: cover; background-position: center; padding: 40px 0 100px 0;">
   <div class="container text-center">
     <div class="wow fadeInUp" data-wow-delay=".2s" style="margin-bottom: 30px;">
       <a href="/" class="default_button" style="padding: 10px 25px; font-size: 14px; background: transparent; border: 1px solid #fff; color: #fff;"><i class="fal fa-long-arrow-left" style="margin-right: 8px;"></i> Back to Home</a>
@@ -48,7 +48,7 @@ const content = `
         <a href="#" class="default_button mt-20" onclick="openEnquireModal(event)" style="display:inline-flex;margin-top:20px;">Talk to a Security Expert <i class="flaticon-right-up"></i></a>
       </div>
       <div class="hc-intro-visual wow fadeInRight" data-wow-delay=".2s">
-        <img src="/images/Technologies/Sunware_Technologies_Cybersecurity.png" alt="Cybersecurity Services">
+        <img src="/images/Technologies/Sunware_Technologies_Cybersecurity.webp" alt="Cybersecurity Services">
         <div class="hc-intro-badge">
           <div class="hc-badge-icon"><i class="fal fa-shield-check"></i></div>
           <div class="hc-badge-text"><strong>24/7 SOC</strong><span>Continuous threat monitoring</span></div>

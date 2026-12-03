@@ -126,7 +126,7 @@ export default function HomePageClient({ content }: { content: string }) {
             const match = entry.content.$t.match(/<img[^>]+src="([^">]+)"/);
             if (match) thumb = match[1];
           } else if (entry.media$thumbnail) { thumb = entry.media$thumbnail.url; }
-          thumb = thumb.replace(/\/s[0-9]+.*?\/|\/w[0-9]+.*?\//, "/s1600/");
+          thumb = thumb.replace(/\/s[0-9]+.*?\/|\/w[0-9]+.*?\//, "/s500/");
           html += '<div class="blog__one-item swiper-slide"><div class="blog__one-item-image" style="margin-bottom:25px;"><a href="/blog?post=' + encodeURIComponent(link) + '" aria-label="Read article: ' + title.replace(/"/g, '').replace(/'/g, '&#39;') + '"><img src="' + thumb + '" alt="' + title.replace(/"/g, '') + '" style="height:250px;width:100%;object-fit:cover;border-radius:16px;" loading="lazy"></a></div><div class="blog__one-item-content"><h3 style="font-size:1rem;font-weight:700;margin-bottom:12px;"><a href="/blog?post=' + encodeURIComponent(link) + '">' + title + '</a></h3><a class="more_btn" aria-label="Read more about ' + title.replace(/"/g, '').replace(/'/g, '&#39;') + '" href="/blog?post=' + encodeURIComponent(link) + '">Read More<i class="flaticon flaticon-right-up"></i></a></div></div>';
         });
         container.innerHTML = html;
