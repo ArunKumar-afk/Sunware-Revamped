@@ -176,5 +176,8 @@ const content = `<!-- Careers Hero Start -->
         </div>`;
 
 export default function Page() {
-  return <HtmlPage content={content} />;
+  return <HtmlPage content={content} breadcrumbItems={[
+    { name: "Home", url: "https://sunwaretechnologies.com" },
+    { name: "Careers", url: "https://sunwaretechnologies.com/careers/" },
+  ]} />;
 }

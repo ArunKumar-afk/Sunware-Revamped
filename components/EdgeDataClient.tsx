@@ -1,7 +1,27 @@
 "use client";
+import { useEffect } from "react";
 import FooterCTA from "./FooterCTA";
 
-export default function EdgeDataClient() {
+interface BreadcrumbItem { name: string; url: string; }
+interface FaqItem { q: string; a: string; }
+
+export default function EdgeDataClient({ breadcrumbItems, faqItems }: { breadcrumbItems?: BreadcrumbItem[]; faqItems?: FaqItem[] }) {
+  useEffect(() => {
+    if (breadcrumbItems?.length) {
+      const id = "breadcrumb-ld"; document.getElementById(id)?.remove();
+      const ld = { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: breadcrumbItems.map((item, i) => ({ "@type": "ListItem", position: i + 1, name: item.name, item: item.url })) };
+      const s = document.createElement("script"); s.id = id; s.type = "application/ld+json"; s.textContent = JSON.stringify(ld); document.head.appendChild(s);
+      return () => { document.getElementById(id)?.remove(); };
+    }
+  }, [breadcrumbItems]);
+  useEffect(() => {
+    if (faqItems?.length) {
+      const id = "faq-ld"; document.getElementById(id)?.remove();
+      const ld = { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faqItems.map((item) => ({ "@type": "Question", name: item.q, acceptedAnswer: { "@type": "Answer", text: item.a } })) };
+      const s = document.createElement("script"); s.id = id; s.type = "application/ld+json"; s.textContent = JSON.stringify(ld); document.head.appendChild(s);
+      return () => { document.getElementById(id)?.remove(); };
+    }
+  }, [faqItems]);
   return (
     <>
       {/* Hero */}

@@ -1,8 +1,57 @@
 "use client";
 import { useEffect, useRef } from "react";
 
-export default function HtmlPage({ content }: { content: string }) {
+interface BreadcrumbItem { name: string; url: string; }
+interface FaqItem { q: string; a: string; }
+
+interface HtmlPageProps {
+  content: string;
+  breadcrumbItems?: BreadcrumbItem[];
+  faqItems?: FaqItem[];
+}
+
+export default function HtmlPage({ content, breadcrumbItems, faqItems }: HtmlPageProps) {
   const ref = useRef<HTMLDivElement>(null);
+
+  // Inject BreadcrumbList JSON-LD
+  useEffect(() => {
+    if (!breadcrumbItems?.length) return;
+    const id = "breadcrumb-ld";
+    document.getElementById(id)?.remove();
+    const ld = {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      itemListElement: breadcrumbItems.map((item, i) => ({
+        "@type": "ListItem", position: i + 1, name: item.name, item: item.url,
+      })),
+    };
+    const s = document.createElement("script");
+    s.id = id; s.type = "application/ld+json";
+    s.textContent = JSON.stringify(ld);
+    document.head.appendChild(s);
+    return () => { document.getElementById(id)?.remove(); };
+  }, [breadcrumbItems]);
+
+  // Inject FAQPage JSON-LD
+  useEffect(() => {
+    if (!faqItems?.length) return;
+    const id = "faq-ld";
+    document.getElementById(id)?.remove();
+    const ld = {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      mainEntity: faqItems.map((item) => ({
+        "@type": "Question",
+        name: item.q,
+        acceptedAnswer: { "@type": "Answer", text: item.a },
+      })),
+    };
+    const s = document.createElement("script");
+    s.id = id; s.type = "application/ld+json";
+    s.textContent = JSON.stringify(ld);
+    document.head.appendChild(s);
+    return () => { document.getElementById(id)?.remove(); };
+  }, [faqItems]);
 
   useEffect(() => {
     if (!ref.current) return;
@@ -78,7 +127,6 @@ export default function HtmlPage({ content }: { content: string }) {
         const india = officesRow.querySelector<HTMLElement>('[data-country="india"]');
         if (india) officesRow.insertBefore(india, officesRow.firstChild);
       }
-      // .com / other: USA already first by default
     }
 
   }, [content]);

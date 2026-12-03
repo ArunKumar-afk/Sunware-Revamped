@@ -1,6 +1,5 @@
 ﻿import type { Metadata } from "next";
-import HtmlPage from "@/components/HtmlPage";
-import BreadcrumbLD from "@/components/BreadcrumbLD";
+import HtmlPage from "@/components/HtmlPage";
 
 export const metadata: Metadata = {
   title: "IoT Innovations - Sunware Technologies",
@@ -187,14 +186,7 @@ const content = `
 </div>`;
 
 export default function Page() {
-  return (
-    <>
-      <BreadcrumbLD items={[
-        { name: "Home", url: "https://sunwaretechnologies.com" },
-        { name: "IoT Innovations", url: "https://sunwaretechnologies.com/iot-innovations/" },
-      ]} />
-      <HtmlPage content={content} />
-    </>
-  );
+  return <HtmlPage content={content} breadcrumbItems={[{ name: "Home", url: "https://sunwaretechnologies.com" },
+        { name: "IoT Innovations", url: "https://sunwaretechnologies.com/iot-innovations/" },]} />;
 }
 
