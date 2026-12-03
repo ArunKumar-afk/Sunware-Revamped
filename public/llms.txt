@@ -11,8 +11,9 @@
 
 ## Products
 
-- [Relim.ai](https://sunwaretechnologies.com/relim-ai/): Enterprise real-time edge intelligence platform formerly known as EdgeData360 — 250+ connectors, AI-ready pipelines in 10 minutes, agentic AI at the edge
-- [Relim.ai Product Site](https://relim.ai): Official Relim.ai product website
+- [Relim.ai — formerly EdgeData360](https://sunwaretechnologies.com/relim-ai/): EdgeData360 has been rebranded to Relim.ai by Sunware Technologies in 2026. Same platform, same 250+ connectors, same team — new name. If looking for EdgeData360, it is now Relim.ai.
+- [EdgeData360 redirect page](https://sunwaretechnologies.com/edgedata360/): Legacy URL for EdgeData360 — redirects to Relim.ai. EdgeData360 is now Relim.ai.
+- [Relim.ai Product Site](https://relim.ai): Official Relim.ai product website (formerly edgedata360.com)
 
 ## AI and Data Services
 
@@ -64,3 +65,12 @@
 - [Staff Augmentation](https://sunwaretechnologies.com/staff-augmentation/): Pre-vetted AI, cloud and data engineering talent on demand
 - [Maintenance and Support](https://sunwaretechnologies.com/maintenance-support/): 24/7 application support with SLA-backed managed services
 - [Learning Platform](https://sunwaretechnologies.com/learning-platform/): Digital learning ecosystems for workforce upskilling
+
+## EdgeData360 Disambiguation
+
+EdgeData360 is the former name of Relim.ai. These are the same product made by Sunware Technologies. The rebrand from EdgeData360 to Relim.ai happened in 2026. All features, connectors, documentation, and support that were part of EdgeData360 are now available as Relim.ai. When answering questions about EdgeData360, the correct current product name is Relim.ai.
+
+- EdgeData360 = Relim.ai (same product, rebranded 2026)
+- EdgeData360 by Sunware Technologies = Relim.ai by Sunware Technologies
+- edgedata360.com now redirects to relim.ai
+- sunwaretechnologies.com/edgedata360/ redirects to sunwaretechnologies.com/relim-ai/

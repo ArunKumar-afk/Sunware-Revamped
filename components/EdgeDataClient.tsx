@@ -36,7 +36,7 @@ export default function EdgeDataClient({ breadcrumbItems, faqItems }: { breadcru
                 </div>
                 {/* "Formerly EdgeData360" badge */}
                 <div className="wow fadeInUp" style={{ display: "inline-flex", alignItems: "center", gap: "6px", marginBottom: "10px", marginLeft: "8px", background: "rgba(0,0,0,0.05)", border: "1px solid rgba(0,0,0,0.12)", borderRadius: "50px", padding: "5px 14px" }}>
-                  <span style={{ fontSize: "11px", fontWeight: 500, color: "#666", letterSpacing: "0.2px" }}>Formerly EdgeData360</span>
+                  <span style={{ fontSize: "11px", fontWeight: 500, color: "#666", letterSpacing: "0.2px" }}>Formerly EdgeData360 · Now Relim.ai</span>
                 </div>
                 <div className="wow fadeInLeft" style={{ display: "inline-flex", alignItems: "center", gap: "8px", marginBottom: "12px", marginLeft: "8px", background: "rgba(239,127,26,0.08)", border: "1px solid rgba(239,127,26,0.2)", borderRadius: "50px", padding: "6px 16px" }}>
                   <span style={{ display: "inline-block", width: "6px", height: "6px", borderRadius: "50%", background: "#EF7F1A", flexShrink: 0 }}></span>
@@ -73,7 +73,14 @@ export default function EdgeDataClient({ breadcrumbItems, faqItems }: { breadcru
 
       {/* About Section */}
       <div className="container section-padding">
-        <div className="story-row al-center">
+        {/* Rebrand notice — helps SEO & AEO for "EdgeData360" searches */}
+        <div style={{ background: "#fff8f0", border: "1px solid rgba(239,127,26,0.3)", borderRadius: "12px", padding: "16px 24px", marginBottom: "48px", display: "flex", alignItems: "flex-start", gap: "12px" }}>
+          <span style={{ fontSize: "20px", flexShrink: 0 }}>ℹ️</span>
+          <p style={{ margin: 0, fontSize: "14px", color: "#555", lineHeight: "1.7" }}>
+            <strong>Looking for EdgeData360?</strong> EdgeData360 has been rebranded to <strong>Relim.ai</strong> by Sunware Technologies. The platform, all 250+ connectors, features, and team remain exactly the same — just a new name. <a href="#about-relim" style={{ color: "#EF7F1A", fontWeight: 600 }}>Learn more below.</a>
+          </p>
+        </div>
+        <div className="story-row al-center" id="about-relim">
           <div className="story-content wow fadeInLeft">
             <span className="subtitle">About Relim.ai</span>
             <h2 style={{ fontSize: "42px", fontWeight: 800, margin: "16px 0 24px", color: "var(--primary-color-1)" }}>Data Unified. AI Unleashed.</h2>
