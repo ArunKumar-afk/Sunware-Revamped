@@ -89,7 +89,7 @@ export default function EdgeDataClient({ breadcrumbItems, faqItems }: { breadcru
             <a className="default_button" href="https://relim.ai" target="_blank" rel="noopener noreferrer">Read More <i className="flaticon-right-up"></i></a>
           </div>
           <div className="story-image wow fadeInRight">
-            <img src="/images/image.webp" alt="Relim.ai Platform Dashboard" style={{ width: "100%", height: "auto", borderRadius: 0, boxShadow: "none" }} />
+            <img src="/images/image.avif" alt="Relim.ai Platform Dashboard" style={{ width: "100%", height: "auto", borderRadius: 0, boxShadow: "none" }} />
           </div>
         </div>
       </div>

@@ -130,9 +130,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Script src="/assets/js/bootstrap.min.js" strategy="afterInteractive" />
         <Script src="/assets/js/wow.min.js" strategy="afterInteractive" />
         <Script src="/assets/js/swiper-bundle.min.js" strategy="afterInteractive" />
-        <Script src="/assets/js/gsap.js" strategy="afterInteractive" />
-        <Script src="/assets/js/scroll-trigger.js" strategy="afterInteractive" />
-        <Script src="/assets/js/split-text.js" strategy="afterInteractive" />
+        {/* GSAP/ScrollTrigger/SplitText removed — not explicitly initialised, saving 124KB */}
         {/* Google Analytics GA4 */}
         <Script src="https://www.googletagmanager.com/gtag/js?id=G-698R671PW8" strategy="afterInteractive" />
         <Script id="gtag-init" strategy="afterInteractive">{`
