@@ -75,20 +75,20 @@
   background-position: center top;
 }
 .leadership-bg-img-1 {
-  animation: lbFade1 12s ease-in-out infinite;
+  animation: lbFade1 7s ease-in-out infinite;
 }
 .leadership-bg-img-2 {
-  animation: lbFade2 12s ease-in-out infinite;
+  animation: lbFade2 7s ease-in-out infinite;
   opacity: 0;
 }
 @keyframes lbFade1 {
-  0%, 38%  { opacity: 1; }
-  48%, 90% { opacity: 0; }
+  0%, 43%  { opacity: 1; }
+  50%, 93% { opacity: 0; }
   100%     { opacity: 1; }
 }
 @keyframes lbFade2 {
-  0%, 38%  { opacity: 0; }
-  48%, 90% { opacity: 1; }
+  0%, 43%  { opacity: 0; }
+  50%, 93% { opacity: 1; }
   100%     { opacity: 0; }
 }
 .leadership-bg-overlay {
