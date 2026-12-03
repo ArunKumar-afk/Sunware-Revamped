@@ -103,7 +103,7 @@ export default function EnquireModal() {
             </div>
           </div>
           <div className="form-group"><label>How can we help?</label><textarea placeholder="Describe your requirements..." name="message" rows={4} required></textarea></div>
-          <button type="submit" className="default_button" disabled={disabled} style={{ width: "100%", justifyContent: "center", marginTop: "10px", ...btnStyle }} dangerouslySetInnerHTML={{ __html: btnText }} />
+          <button type="submit" className="default_button" aria-label="Send enquiry" disabled={disabled} style={{ width: "100%", justifyContent: "center", marginTop: "10px", ...btnStyle }} dangerouslySetInnerHTML={{ __html: btnText }} />
         </form>
       </div>
     </div>
