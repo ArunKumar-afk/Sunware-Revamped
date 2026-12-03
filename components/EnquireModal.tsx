@@ -86,7 +86,7 @@ export default function EnquireModal() {
         <form className="enquire-form" ref={formRef} onSubmit={handleSubmit}>
           <div className="form-row">
             <div className="form-group"><label>Full Name</label><input type="text" placeholder="Enter your name" name="name" required /></div>
-            <div className="form-group"><label>Corporate Email</label><input type="email" placeholder="Enter your email address" name="email" required /></div>
+            <div className="form-group"><label>Corporate Email</label><input type="email" placeholder="Enter your email address" name="email" required suppressHydrationWarning /></div>
           </div>
           <div className="form-row">
             <div className="form-group"><label>Phone Number</label><input type="tel" placeholder="Enter your phone number (optional)" name="phone" /></div>

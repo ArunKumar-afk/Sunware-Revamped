@@ -54,6 +54,14 @@
   margin: 0;
 }
 
+/* ── Industry nav active state — white text on blue background ── */
+.industry-nav-item.active,
+.industry-nav-item.active h3,
+.industry-nav-item.active .industry-nav-label,
+.industry-nav-item.active h5 {
+  color: #fff !important;
+}
+
 /* Main content wrapper */
 .main-content-wrapper {
   position: relative;
