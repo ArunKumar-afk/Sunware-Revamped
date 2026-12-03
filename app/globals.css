@@ -62,6 +62,57 @@
   color: #fff !important;
 }
 
+/* ── Leadership section — two-photo crossfade carousel ── */
+.leadership-bg-wrap {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+.leadership-bg-img {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center top;
+}
+.leadership-bg-img-1 {
+  animation: lbFade1 12s ease-in-out infinite;
+}
+.leadership-bg-img-2 {
+  animation: lbFade2 12s ease-in-out infinite;
+  opacity: 0;
+}
+@keyframes lbFade1 {
+  0%, 38%  { opacity: 1; }
+  48%, 90% { opacity: 0; }
+  100%     { opacity: 1; }
+}
+@keyframes lbFade2 {
+  0%, 38%  { opacity: 0; }
+  48%, 90% { opacity: 1; }
+  100%     { opacity: 0; }
+}
+.leadership-bg-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(10,15,30,0.55), rgba(10,15,30,0.65));
+  z-index: 1;
+}
+/* City label that fades with its photo */
+.leadership-city-label {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  background: rgba(239,127,26,0.85);
+  color: #fff;
+  padding: 4px 12px;
+  border-radius: 20px;
+  margin-top: 24px;
+}
+.city-label-1 { animation: lbFade1 12s ease-in-out infinite; }
+.city-label-2 { animation: lbFade2 12s ease-in-out infinite; opacity: 0; position: absolute; left: 50%; transform: translateX(-50%); white-space: nowrap; }
+
 /* Main content wrapper */
 .main-content-wrapper {
   position: relative;

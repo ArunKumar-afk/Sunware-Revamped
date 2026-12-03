@@ -86,14 +86,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="dns-prefetch" href="https://images.unsplash.com" />
         <link rel="dns-prefetch" href="https://flagcdn.com" />
         {/* Preload LCP image — first hero slide */}
-        <link rel="preload" as="image" href="/images/relimheroimage.png" fetchPriority="high" />
+        <link rel="preload" as="image" href="/images/relimheroimage.webp" fetchPriority="high" />
         {/* Critical CSS — synchronous, needed for first paint */}
         <link rel="stylesheet" href="/assets/css/bootstrap.min.css" />
-        <link rel="stylesheet" href="/assets/css/fontawesome.css" />
         <link rel="stylesheet" href="/assets/font/flaticon_flexitype.css" />
         <link rel="stylesheet" href="/assets/css/swiper-bundle.min.css" />
         <link rel="stylesheet" href="/assets/css/style.css" />
-        {/* Non-critical CSS — deferred, no visible impact on first paint */}
+        {/* Non-critical CSS — deferred to remove render-blocking */}
         {/* JSON-LD Schemas — static, server-rendered only */}
         <script type="application/ld+json" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: orgJsonLd }} />
         <script type="application/ld+json" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: localBizJsonLd }} />
@@ -106,9 +105,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Preloader />
         {/* Defer non-critical CSS after page load — removes render-blocking */}
         <Script id="deferred-css" strategy="afterInteractive">{`
-          ['animate','magnific-popup'].forEach(function(c){
+          ['animate','magnific-popup','/assets/css/fontawesome'].forEach(function(c){
             var l=document.createElement('link');l.rel='stylesheet';
-            l.href='/assets/css/'+c+'.css';document.head.appendChild(l);
+            l.href=(c.startsWith('/')?c:'/assets/css/'+c)+'.css';
+            document.head.appendChild(l);
           });
         `}</Script>
         <div className="cursor">
